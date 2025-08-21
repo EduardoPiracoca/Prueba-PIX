@@ -1,0 +1,852 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<RobotizationProject xmlns:i="http://www.w3.org/2001/XMLSchema-instance" z:Id="i1" xmlns:z="http://schemas.microsoft.com/2003/10/Serialization/" xmlns="http://schemas.datacontract.org/2004/07/BR.Logic">
+  <Dependencies>
+    <ProjectDependency>
+      <Dependencies>
+        <ProjectDependency>
+          <Dependencies i:nil="true" />
+          <FileName>Microsoft.Identity.Web.3.13.2.nupkg</FileName>
+          <Hash>YeKBO/kc8mY0nL8qQ+xsXBTwojnUAr8Ap6R09bvkhrA=</Hash>
+          <Id>Microsoft.Identity.Web</Id>
+          <MasterUrl i:nil="true" />
+          <Name>Microsoft.Identity.Web</Name>
+          <ServerUrl>nuget.org</ServerUrl>
+          <Version>3.13.2</Version>
+        </ProjectDependency>
+        <ProjectDependency>
+          <Dependencies i:nil="true" />
+          <FileName>Microsoft.Identity.Web.Certificateless.3.13.2.nupkg</FileName>
+          <Hash>0dGb8NO+/vKiyv+SyelK7PuA3bsYByZR4q9wY3Wb+kQ=</Hash>
+          <Id>Microsoft.Identity.Web.Certificateless</Id>
+          <MasterUrl i:nil="true" />
+          <Name>Microsoft.Identity.Web.Certificateless</Name>
+          <ServerUrl>nuget.org</ServerUrl>
+          <Version>3.13.2</Version>
+        </ProjectDependency>
+        <ProjectDependency>
+          <Dependencies i:nil="true" />
+          <FileName>Microsoft.Extensions.Logging.Abstractions.2.1.0.nupkg</FileName>
+          <Hash>0i4YUnMQ4DE0KDp47pssJLUIw8YAsHf2NZN0xoOLb78=</Hash>
+          <Id>Microsoft.Extensions.Logging.Abstractions</Id>
+          <MasterUrl i:nil="true" />
+          <Name>Microsoft.Extensions.Logging.Abstractions</Name>
+          <ServerUrl>nuget.org</ServerUrl>
+          <Version>2.1.0</Version>
+        </ProjectDependency>
+        <ProjectDependency>
+          <Dependencies i:nil="true" />
+          <FileName>Microsoft.Identity.Client.4.76.0.nupkg</FileName>
+          <Hash>v5/iulShs0yMHvNoRo/pbDVYu3tOl9Y7kovSKJbgQnc=</Hash>
+          <Id>Microsoft.Identity.Client</Id>
+          <MasterUrl i:nil="true" />
+          <Name>Microsoft.Identity.Client</Name>
+          <ServerUrl>nuget.org</ServerUrl>
+          <Version>4.76.0</Version>
+        </ProjectDependency>
+        <ProjectDependency>
+          <Dependencies i:nil="true" />
+          <FileName>Microsoft.IdentityModel.Abstractions.6.35.0.nupkg</FileName>
+          <Hash>bxyYu6/QgaA4TQYBr5d+bzICL+ktlkdy/tb/1fBu00Q=</Hash>
+          <Id>Microsoft.IdentityModel.Abstractions</Id>
+          <MasterUrl i:nil="true" />
+          <Name>Microsoft.IdentityModel.Abstractions</Name>
+          <ServerUrl>nuget.org</ServerUrl>
+          <Version>6.35.0</Version>
+        </ProjectDependency>
+        <ProjectDependency>
+          <Dependencies i:nil="true" />
+          <FileName>System.Diagnostics.DiagnosticSource.6.0.1.nupkg</FileName>
+          <Hash>Xi8wrUjVlioz//TPQjFHqcV/QGhTqnTfUcltsNlcCJ4=</Hash>
+          <Id>System.Diagnostics.DiagnosticSource</Id>
+          <MasterUrl i:nil="true" />
+          <Name>System.Diagnostics.DiagnosticSource</Name>
+          <ServerUrl>nuget.org</ServerUrl>
+          <Version>6.0.1</Version>
+        </ProjectDependency>
+        <ProjectDependency>
+          <Dependencies i:nil="true" />
+          <FileName>System.Runtime.CompilerServices.Unsafe.6.0.0.nupkg</FileName>
+          <Hash>bEG1PnDp7uKYz/OgLOWs3RWwQSVYm+AnPwVmAmcgp2I=</Hash>
+          <Id>System.Runtime.CompilerServices.Unsafe</Id>
+          <MasterUrl i:nil="true" />
+          <Name>System.Runtime.CompilerServices.Unsafe</Name>
+          <ServerUrl>nuget.org</ServerUrl>
+          <Version>6.0.0</Version>
+        </ProjectDependency>
+        <ProjectDependency>
+          <Dependencies i:nil="true" />
+          <FileName>Microsoft.IdentityModel.JsonWebTokens.8.14.0.nupkg</FileName>
+          <Hash>YBXaSWnLgxIQxv+Lwt2aRC20miFguNZbbuTc2Jjq+Ys=</Hash>
+          <Id>Microsoft.IdentityModel.JsonWebTokens</Id>
+          <MasterUrl i:nil="true" />
+          <Name>Microsoft.IdentityModel.JsonWebTokens</Name>
+          <ServerUrl>nuget.org</ServerUrl>
+          <Version>8.14.0</Version>
+        </ProjectDependency>
+        <ProjectDependency>
+          <Dependencies i:nil="true" />
+          <FileName>Microsoft.IdentityModel.Tokens.8.14.0.nupkg</FileName>
+          <Hash>ALeMe3AjEy4dazHTBeR1JHMtzm+sqS3RbrjQWoNbuno=</Hash>
+          <Id>Microsoft.IdentityModel.Tokens</Id>
+          <MasterUrl i:nil="true" />
+          <Name>Microsoft.IdentityModel.Tokens</Name>
+          <ServerUrl>nuget.org</ServerUrl>
+          <Version>8.14.0</Version>
+        </ProjectDependency>
+        <ProjectDependency>
+          <Dependencies i:nil="true" />
+          <FileName>Microsoft.IdentityModel.Logging.8.14.0.nupkg</FileName>
+          <Hash>QvCJplLvTGTXZKGbRMccW2hld6oWUhHkneZd+msn9aE=</Hash>
+          <Id>Microsoft.IdentityModel.Logging</Id>
+          <MasterUrl i:nil="true" />
+          <Name>Microsoft.IdentityModel.Logging</Name>
+          <ServerUrl>nuget.org</ServerUrl>
+          <Version>8.14.0</Version>
+        </ProjectDependency>
+        <ProjectDependency>
+          <Dependencies i:nil="true" />
+          <FileName>Microsoft.IdentityModel.Abstractions.8.14.0.nupkg</FileName>
+          <Hash>bkCuz1Wj56N+LHWLvHKLcCtIRqBK+3k5vD2qfB7xXKk=</Hash>
+          <Id>Microsoft.IdentityModel.Abstractions</Id>
+          <MasterUrl i:nil="true" />
+          <Name>Microsoft.IdentityModel.Abstractions</Name>
+          <ServerUrl>nuget.org</ServerUrl>
+          <Version>8.14.0</Version>
+        </ProjectDependency>
+        <ProjectDependency>
+          <Dependencies i:nil="true" />
+          <FileName>Microsoft.Bcl.TimeProvider.8.0.1.nupkg</FileName>
+          <Hash>TQRaWjk1aZu+jn/rR8oOv8BJEG31i6mPkf3BkIR7C+c=</Hash>
+          <Id>Microsoft.Bcl.TimeProvider</Id>
+          <MasterUrl i:nil="true" />
+          <Name>Microsoft.Bcl.TimeProvider</Name>
+          <ServerUrl>nuget.org</ServerUrl>
+          <Version>8.0.1</Version>
+        </ProjectDependency>
+        <ProjectDependency>
+          <Dependencies i:nil="true" />
+          <FileName>Microsoft.Bcl.AsyncInterfaces.8.0.0.nupkg</FileName>
+          <Hash>9aWmiwMJKrKr9ohD1KSuol37y+jdDxPGJct3m2/Bknw=</Hash>
+          <Id>Microsoft.Bcl.AsyncInterfaces</Id>
+          <MasterUrl i:nil="true" />
+          <Name>Microsoft.Bcl.AsyncInterfaces</Name>
+          <ServerUrl>nuget.org</ServerUrl>
+          <Version>8.0.0</Version>
+        </ProjectDependency>
+        <ProjectDependency>
+          <Dependencies i:nil="true" />
+          <FileName>Microsoft.Extensions.Logging.Abstractions.6.0.0.nupkg</FileName>
+          <Hash>QNqcQ3x+MOK7lXbWkCzSOWa/2QyYNbdM/OEEbWN15Sw=</Hash>
+          <Id>Microsoft.Extensions.Logging.Abstractions</Id>
+          <MasterUrl i:nil="true" />
+          <Name>Microsoft.Extensions.Logging.Abstractions</Name>
+          <ServerUrl>nuget.org</ServerUrl>
+          <Version>6.0.0</Version>
+        </ProjectDependency>
+        <ProjectDependency>
+          <Dependencies i:nil="true" />
+          <FileName>System.Text.Json.8.0.5.nupkg</FileName>
+          <Hash>yKxo54w5odWT6nPruUVsaX53oPRe+gKzGvLnnxtwP68=</Hash>
+          <Id>System.Text.Json</Id>
+          <MasterUrl i:nil="true" />
+          <Name>System.Text.Json</Name>
+          <ServerUrl>nuget.org</ServerUrl>
+          <Version>8.0.5</Version>
+        </ProjectDependency>
+        <ProjectDependency>
+          <Dependencies i:nil="true" />
+          <FileName>System.Text.Encodings.Web.8.0.0.nupkg</FileName>
+          <Hash>IUQkQkV9po1LC0QsqrilqwNzPvnc+4eVvq+hCvq8fvE=</Hash>
+          <Id>System.Text.Encodings.Web</Id>
+          <MasterUrl i:nil="true" />
+          <Name>System.Text.Encodings.Web</Name>
+          <ServerUrl>nuget.org</ServerUrl>
+          <Version>8.0.0</Version>
+        </ProjectDependency>
+        <ProjectDependency>
+          <Dependencies i:nil="true" />
+          <FileName>Microsoft.Identity.Web.Certificate.3.13.2.nupkg</FileName>
+          <Hash>o/GJzyAZCdNXhWEboou+NAXqb0X9txSjYk6e6P8zmb0=</Hash>
+          <Id>Microsoft.Identity.Web.Certificate</Id>
+          <MasterUrl i:nil="true" />
+          <Name>Microsoft.Identity.Web.Certificate</Name>
+          <ServerUrl>nuget.org</ServerUrl>
+          <Version>3.13.2</Version>
+        </ProjectDependency>
+        <ProjectDependency>
+          <Dependencies i:nil="true" />
+          <FileName>Microsoft.Identity.Web.Diagnostics.3.13.2.nupkg</FileName>
+          <Hash>KhNgT38zS5fuoxAL/6/ECQgKYYYtyUbeN94nJCzXASA=</Hash>
+          <Id>Microsoft.Identity.Web.Diagnostics</Id>
+          <MasterUrl i:nil="true" />
+          <Name>Microsoft.Identity.Web.Diagnostics</Name>
+          <ServerUrl>nuget.org</ServerUrl>
+          <Version>3.13.2</Version>
+        </ProjectDependency>
+        <ProjectDependency>
+          <Dependencies i:nil="true" />
+          <FileName>Azure.Identity.1.11.4.nupkg</FileName>
+          <Hash>J3nI80CQwS7fwRLnqBxqZNemxqP05rcn3x44YpIf2no=</Hash>
+          <Id>Azure.Identity</Id>
+          <MasterUrl i:nil="true" />
+          <Name>Azure.Identity</Name>
+          <ServerUrl>nuget.org</ServerUrl>
+          <Version>1.11.4</Version>
+        </ProjectDependency>
+        <ProjectDependency>
+          <Dependencies i:nil="true" />
+          <FileName>Azure.Core.1.38.0.nupkg</FileName>
+          <Hash>gzWMtIZJgwtE51dTMzLCbN4KxmE4/bzdjb/NU86N1uY=</Hash>
+          <Id>Azure.Core</Id>
+          <MasterUrl i:nil="true" />
+          <Name>Azure.Core</Name>
+          <ServerUrl>nuget.org</ServerUrl>
+          <Version>1.38.0</Version>
+        </ProjectDependency>
+        <ProjectDependency>
+          <Dependencies i:nil="true" />
+          <FileName>Microsoft.Bcl.AsyncInterfaces.1.1.1.nupkg</FileName>
+          <Hash>fAcX4sxE0veWM1CZBtXR/Unky+6sE33yrV7ohrWGKig=</Hash>
+          <Id>Microsoft.Bcl.AsyncInterfaces</Id>
+          <MasterUrl i:nil="true" />
+          <Name>Microsoft.Bcl.AsyncInterfaces</Name>
+          <ServerUrl>nuget.org</ServerUrl>
+          <Version>1.1.1</Version>
+        </ProjectDependency>
+        <ProjectDependency>
+          <Dependencies i:nil="true" />
+          <FileName>System.ClientModel.1.0.0.nupkg</FileName>
+          <Hash>yHb72M/Z8LeSZea9TKw2eD0SdYEoCNwVw6Z3695SC2Y=</Hash>
+          <Id>System.ClientModel</Id>
+          <MasterUrl i:nil="true" />
+          <Name>System.ClientModel</Name>
+          <ServerUrl>nuget.org</ServerUrl>
+          <Version>1.0.0</Version>
+        </ProjectDependency>
+        <ProjectDependency>
+          <Dependencies i:nil="true" />
+          <FileName>System.Memory.Data.1.0.2.nupkg</FileName>
+          <Hash>XiVrVQZQIz4NgjiK/wtH8iZhhOZ9MJ+X2hL2/8BrGN0=</Hash>
+          <Id>System.Memory.Data</Id>
+          <MasterUrl i:nil="true" />
+          <Name>System.Memory.Data</Name>
+          <ServerUrl>nuget.org</ServerUrl>
+          <Version>1.0.2</Version>
+        </ProjectDependency>
+        <ProjectDependency>
+          <Dependencies i:nil="true" />
+          <FileName>System.Text.Encodings.Web.4.7.2.nupkg</FileName>
+          <Hash>CUZOulSeRy1CGBm7mrNrTumA9od9peKiIDR/Nb1B4io=</Hash>
+          <Id>System.Text.Encodings.Web</Id>
+          <MasterUrl i:nil="true" />
+          <Name>System.Text.Encodings.Web</Name>
+          <ServerUrl>nuget.org</ServerUrl>
+          <Version>4.7.2</Version>
+        </ProjectDependency>
+        <ProjectDependency>
+          <Dependencies i:nil="true" />
+          <FileName>System.Text.Json.4.6.0.nupkg</FileName>
+          <Hash>acT8FAyHKkR3u6iAHzm9MFLUgkYFO627MhNEDs0QVUc=</Hash>
+          <Id>System.Text.Json</Id>
+          <MasterUrl i:nil="true" />
+          <Name>System.Text.Json</Name>
+          <ServerUrl>nuget.org</ServerUrl>
+          <Version>4.6.0</Version>
+        </ProjectDependency>
+        <ProjectDependency>
+          <Dependencies i:nil="true" />
+          <FileName>System.Text.Json.4.7.2.nupkg</FileName>
+          <Hash>xA8PZwxX9iOJvPbfdi7LWjM2RMVJ7hmtEqS9JvgNsoM=</Hash>
+          <Id>System.Text.Json</Id>
+          <MasterUrl i:nil="true" />
+          <Name>System.Text.Json</Name>
+          <ServerUrl>nuget.org</ServerUrl>
+          <Version>4.7.2</Version>
+        </ProjectDependency>
+        <ProjectDependency>
+          <Dependencies i:nil="true" />
+          <FileName>System.Numerics.Vectors.4.5.0.nupkg</FileName>
+          <Hash>qdSTIFgf2htPS+YhLGjAGiLN8igCYJnCCo6r78+Q+c8=</Hash>
+          <Id>System.Numerics.Vectors</Id>
+          <MasterUrl i:nil="true" />
+          <Name>System.Numerics.Vectors</Name>
+          <ServerUrl>nuget.org</ServerUrl>
+          <Version>4.5.0</Version>
+        </ProjectDependency>
+        <ProjectDependency>
+          <Dependencies i:nil="true" />
+          <FileName>System.Threading.Tasks.Extensions.4.5.4.nupkg</FileName>
+          <Hash>owSpY8wHlsUXn5xrfYAiu847L6fAKethlvYx97Ri1ng=</Hash>
+          <Id>System.Threading.Tasks.Extensions</Id>
+          <MasterUrl i:nil="true" />
+          <Name>System.Threading.Tasks.Extensions</Name>
+          <ServerUrl>nuget.org</ServerUrl>
+          <Version>4.5.4</Version>
+        </ProjectDependency>
+        <ProjectDependency>
+          <Dependencies i:nil="true" />
+          <FileName>Microsoft.Identity.Client.4.61.3.nupkg</FileName>
+          <Hash>1cccC8EWlIQlJ3SSOB7CNImOYSaxsJpRHvlCgv2yOtA=</Hash>
+          <Id>Microsoft.Identity.Client</Id>
+          <MasterUrl i:nil="true" />
+          <Name>Microsoft.Identity.Client</Name>
+          <ServerUrl>nuget.org</ServerUrl>
+          <Version>4.61.3</Version>
+        </ProjectDependency>
+        <ProjectDependency>
+          <Dependencies i:nil="true" />
+          <FileName>Microsoft.Identity.Client.Extensions.Msal.4.61.3.nupkg</FileName>
+          <Hash>nFQ2C7S4BQ4nvQmGAc5Ar7/ynKyztvK7fPKrpJXaQFE=</Hash>
+          <Id>Microsoft.Identity.Client.Extensions.Msal</Id>
+          <MasterUrl i:nil="true" />
+          <Name>Microsoft.Identity.Client.Extensions.Msal</Name>
+          <ServerUrl>nuget.org</ServerUrl>
+          <Version>4.61.3</Version>
+        </ProjectDependency>
+        <ProjectDependency>
+          <Dependencies i:nil="true" />
+          <FileName>System.Security.Cryptography.ProtectedData.4.5.0.nupkg</FileName>
+          <Hash>Z+X1Z2lErLL7Ynt2jFszku6/IgrngO3V1bSfZTBiFIc=</Hash>
+          <Id>System.Security.Cryptography.ProtectedData</Id>
+          <MasterUrl i:nil="true" />
+          <Name>System.Security.Cryptography.ProtectedData</Name>
+          <ServerUrl>nuget.org</ServerUrl>
+          <Version>4.5.0</Version>
+        </ProjectDependency>
+        <ProjectDependency>
+          <Dependencies i:nil="true" />
+          <FileName>System.Memory.4.5.4.nupkg</FileName>
+          <Hash>3sCEfzO4gj5CYGctl9ZXQRRhwAraMQfse7yzKoRe65E=</Hash>
+          <Id>System.Memory</Id>
+          <MasterUrl i:nil="true" />
+          <Name>System.Memory</Name>
+          <ServerUrl>nuget.org</ServerUrl>
+          <Version>4.5.4</Version>
+        </ProjectDependency>
+        <ProjectDependency>
+          <Dependencies i:nil="true" />
+          <FileName>System.Security.Cryptography.ProtectedData.4.7.0.nupkg</FileName>
+          <Hash>dZfs5q3Ij1W1eJCfYjxI2o+41aSiFpaAugpoECaCOug=</Hash>
+          <Id>System.Security.Cryptography.ProtectedData</Id>
+          <MasterUrl i:nil="true" />
+          <Name>System.Security.Cryptography.ProtectedData</Name>
+          <ServerUrl>nuget.org</ServerUrl>
+          <Version>4.7.0</Version>
+        </ProjectDependency>
+        <ProjectDependency>
+          <Dependencies i:nil="true" />
+          <FileName>Azure.Security.KeyVault.Certificates.4.6.0.nupkg</FileName>
+          <Hash>Wc5KwZqBVcjoi/0rzoSC9KzulcpShqXu0/+fCWWo5/U=</Hash>
+          <Id>Azure.Security.KeyVault.Certificates</Id>
+          <MasterUrl i:nil="true" />
+          <Name>Azure.Security.KeyVault.Certificates</Name>
+          <ServerUrl>nuget.org</ServerUrl>
+          <Version>4.6.0</Version>
+        </ProjectDependency>
+        <ProjectDependency>
+          <Dependencies i:nil="true" />
+          <FileName>Azure.Core.1.37.0.nupkg</FileName>
+          <Hash>ETDRf0+cNgVa1udMkhjYkOLP5Hd0NtiSQqAZHCjevds=</Hash>
+          <Id>Azure.Core</Id>
+          <MasterUrl i:nil="true" />
+          <Name>Azure.Core</Name>
+          <ServerUrl>nuget.org</ServerUrl>
+          <Version>1.37.0</Version>
+        </ProjectDependency>
+        <ProjectDependency>
+          <Dependencies i:nil="true" />
+          <FileName>Azure.Security.KeyVault.Secrets.4.6.0.nupkg</FileName>
+          <Hash>72izkpS/KHnuiouL9Ca4auueB/066Rl/7p4LyXpAkTQ=</Hash>
+          <Id>Azure.Security.KeyVault.Secrets</Id>
+          <MasterUrl i:nil="true" />
+          <Name>Azure.Security.KeyVault.Secrets</Name>
+          <ServerUrl>nuget.org</ServerUrl>
+          <Version>4.6.0</Version>
+        </ProjectDependency>
+        <ProjectDependency>
+          <Dependencies i:nil="true" />
+          <FileName>Microsoft.Extensions.Logging.Abstractions.7.0.0.nupkg</FileName>
+          <Hash>uoMkX/TnwP0YabThacTMmyxdc9itQp73CN7xEFFox74=</Hash>
+          <Id>Microsoft.Extensions.Logging.Abstractions</Id>
+          <MasterUrl i:nil="true" />
+          <Name>Microsoft.Extensions.Logging.Abstractions</Name>
+          <ServerUrl>nuget.org</ServerUrl>
+          <Version>7.0.0</Version>
+        </ProjectDependency>
+        <ProjectDependency>
+          <Dependencies i:nil="true" />
+          <FileName>Microsoft.Identity.Abstractions.9.3.0.nupkg</FileName>
+          <Hash>vzR37PdbKQaCveLin2/o+nwgGl9EY2ISB36y+t7k1Qc=</Hash>
+          <Id>Microsoft.Identity.Abstractions</Id>
+          <MasterUrl i:nil="true" />
+          <Name>Microsoft.Identity.Abstractions</Name>
+          <ServerUrl>nuget.org</ServerUrl>
+          <Version>9.3.0</Version>
+        </ProjectDependency>
+        <ProjectDependency>
+          <Dependencies i:nil="true" />
+          <FileName>Microsoft.Identity.Web.TokenAcquisition.3.13.2.nupkg</FileName>
+          <Hash>8qMfQB9y4OAMO+tX2GSp5NzenoRLi8gxwn/w0aASU4o=</Hash>
+          <Id>Microsoft.Identity.Web.TokenAcquisition</Id>
+          <MasterUrl i:nil="true" />
+          <Name>Microsoft.Identity.Web.TokenAcquisition</Name>
+          <ServerUrl>nuget.org</ServerUrl>
+          <Version>3.13.2</Version>
+        </ProjectDependency>
+        <ProjectDependency>
+          <Dependencies i:nil="true" />
+          <FileName>Microsoft.Identity.Web.TokenCache.3.13.2.nupkg</FileName>
+          <Hash>eEZZV//7ueaLdYVU1FCa2Sqz1OGGeem6r9KO/AAm6vk=</Hash>
+          <Id>Microsoft.Identity.Web.TokenCache</Id>
+          <MasterUrl i:nil="true" />
+          <Name>Microsoft.Identity.Web.TokenCache</Name>
+          <ServerUrl>nuget.org</ServerUrl>
+          <Version>3.13.2</Version>
+        </ProjectDependency>
+        <ProjectDependency>
+          <Dependencies i:nil="true" />
+          <FileName>Microsoft.AspNetCore.DataProtection.7.0.0.nupkg</FileName>
+          <Hash>YzAjJN+nTfyfyW1jwo2siCaoM0oc8I74PGwicC6d/10=</Hash>
+          <Id>Microsoft.AspNetCore.DataProtection</Id>
+          <MasterUrl i:nil="true" />
+          <Name>Microsoft.AspNetCore.DataProtection</Name>
+          <ServerUrl>nuget.org</ServerUrl>
+          <Version>7.0.0</Version>
+        </ProjectDependency>
+        <ProjectDependency>
+          <Dependencies i:nil="true" />
+          <FileName>Microsoft.AspNetCore.DataProtection.Abstractions.7.0.0.nupkg</FileName>
+          <Hash>fBMXNpqNYCtpMdHDTJcwG0SX1xKhHSuHsDvgJkC0Wv0=</Hash>
+          <Id>Microsoft.AspNetCore.DataProtection.Abstractions</Id>
+          <MasterUrl i:nil="true" />
+          <Name>Microsoft.AspNetCore.DataProtection.Abstractions</Name>
+          <ServerUrl>nuget.org</ServerUrl>
+          <Version>7.0.0</Version>
+        </ProjectDependency>
+        <ProjectDependency>
+          <Dependencies i:nil="true" />
+          <FileName>Microsoft.AspNetCore.Cryptography.Internal.7.0.0.nupkg</FileName>
+          <Hash>DQB6dIvxUi+rpOcGXuGTHIl+YtwgmYgiJVBbzFhnAtE=</Hash>
+          <Id>Microsoft.AspNetCore.Cryptography.Internal</Id>
+          <MasterUrl i:nil="true" />
+          <Name>Microsoft.AspNetCore.Cryptography.Internal</Name>
+          <ServerUrl>nuget.org</ServerUrl>
+          <Version>7.0.0</Version>
+        </ProjectDependency>
+        <ProjectDependency>
+          <Dependencies i:nil="true" />
+          <FileName>Microsoft.Extensions.DependencyInjection.Abstractions.7.0.0.nupkg</FileName>
+          <Hash>55lsa2QdX1CJn1TpW1vTnkvbGXKCeE9P0O6AkW49LaA=</Hash>
+          <Id>Microsoft.Extensions.DependencyInjection.Abstractions</Id>
+          <MasterUrl i:nil="true" />
+          <Name>Microsoft.Extensions.DependencyInjection.Abstractions</Name>
+          <ServerUrl>nuget.org</ServerUrl>
+          <Version>7.0.0</Version>
+        </ProjectDependency>
+        <ProjectDependency>
+          <Dependencies i:nil="true" />
+          <FileName>Microsoft.Extensions.Hosting.Abstractions.7.0.0.nupkg</FileName>
+          <Hash>OEmUL/iQEKyvg0BbpyNkoyBhhvEosCTb1lS1kLX7usA=</Hash>
+          <Id>Microsoft.Extensions.Hosting.Abstractions</Id>
+          <MasterUrl i:nil="true" />
+          <Name>Microsoft.Extensions.Hosting.Abstractions</Name>
+          <ServerUrl>nuget.org</ServerUrl>
+          <Version>7.0.0</Version>
+        </ProjectDependency>
+        <ProjectDependency>
+          <Dependencies i:nil="true" />
+          <FileName>Microsoft.Extensions.Configuration.Abstractions.7.0.0.nupkg</FileName>
+          <Hash>QwX//PcURR6aGhH1QFkVmSayqnHaCsFPeE9d8J9nSKs=</Hash>
+          <Id>Microsoft.Extensions.Configuration.Abstractions</Id>
+          <MasterUrl i:nil="true" />
+          <Name>Microsoft.Extensions.Configuration.Abstractions</Name>
+          <ServerUrl>nuget.org</ServerUrl>
+          <Version>7.0.0</Version>
+        </ProjectDependency>
+        <ProjectDependency>
+          <Dependencies i:nil="true" />
+          <FileName>Microsoft.Extensions.Primitives.7.0.0.nupkg</FileName>
+          <Hash>AGnfNNDvZDGZ0Er9JQxeyLoUbVH+jfXF3anFr12qk6w=</Hash>
+          <Id>Microsoft.Extensions.Primitives</Id>
+          <MasterUrl i:nil="true" />
+          <Name>Microsoft.Extensions.Primitives</Name>
+          <ServerUrl>nuget.org</ServerUrl>
+          <Version>7.0.0</Version>
+        </ProjectDependency>
+        <ProjectDependency>
+          <Dependencies i:nil="true" />
+          <FileName>Microsoft.Extensions.FileProviders.Abstractions.7.0.0.nupkg</FileName>
+          <Hash>DaCwAukg2y9/56sVUE8p7UH8Plten+3bl/5JT6cHwjk=</Hash>
+          <Id>Microsoft.Extensions.FileProviders.Abstractions</Id>
+          <MasterUrl i:nil="true" />
+          <Name>Microsoft.Extensions.FileProviders.Abstractions</Name>
+          <ServerUrl>nuget.org</ServerUrl>
+          <Version>7.0.0</Version>
+        </ProjectDependency>
+        <ProjectDependency>
+          <Dependencies i:nil="true" />
+          <FileName>Microsoft.Extensions.Options.7.0.0.nupkg</FileName>
+          <Hash>pj9I/2HpCU7bLu002/Bb5NF+ofUrJ3IyH7yVqfP8IC0=</Hash>
+          <Id>Microsoft.Extensions.Options</Id>
+          <MasterUrl i:nil="true" />
+          <Name>Microsoft.Extensions.Options</Name>
+          <ServerUrl>nuget.org</ServerUrl>
+          <Version>7.0.0</Version>
+        </ProjectDependency>
+        <ProjectDependency>
+          <Dependencies i:nil="true" />
+          <FileName>System.Security.Cryptography.Xml.7.0.0.nupkg</FileName>
+          <Hash>aNf2Z5qgNugqEp4AGjLyybXpCETPd64G9caNbA6kCHc=</Hash>
+          <Id>System.Security.Cryptography.Xml</Id>
+          <MasterUrl i:nil="true" />
+          <Name>System.Security.Cryptography.Xml</Name>
+          <ServerUrl>nuget.org</ServerUrl>
+          <Version>7.0.0</Version>
+        </ProjectDependency>
+        <ProjectDependency>
+          <Dependencies i:nil="true" />
+          <FileName>System.Security.Cryptography.Pkcs.7.0.0.nupkg</FileName>
+          <Hash>3J3vL9hcKSuZjT2GKappa2A9p2xJm1nH2asTNAl8ZCA=</Hash>
+          <Id>System.Security.Cryptography.Pkcs</Id>
+          <MasterUrl i:nil="true" />
+          <Name>System.Security.Cryptography.Pkcs</Name>
+          <ServerUrl>nuget.org</ServerUrl>
+          <Version>7.0.0</Version>
+        </ProjectDependency>
+        <ProjectDependency>
+          <Dependencies i:nil="true" />
+          <FileName>System.Formats.Asn1.7.0.0.nupkg</FileName>
+          <Hash>eMF+SD/yeslf/wOIlOTlpfpj3LtP6HUilGeSj++bJKg=</Hash>
+          <Id>System.Formats.Asn1</Id>
+          <MasterUrl i:nil="true" />
+          <Name>System.Formats.Asn1</Name>
+          <ServerUrl>nuget.org</ServerUrl>
+          <Version>7.0.0</Version>
+        </ProjectDependency>
+        <ProjectDependency>
+          <Dependencies i:nil="true" />
+          <FileName>Microsoft.Extensions.Caching.Memory.7.0.0.nupkg</FileName>
+          <Hash>riW2ljjCXv5T9RjCnmdOH6wMKhFCfA1bLV7iHMwzuCY=</Hash>
+          <Id>Microsoft.Extensions.Caching.Memory</Id>
+          <MasterUrl i:nil="true" />
+          <Name>Microsoft.Extensions.Caching.Memory</Name>
+          <ServerUrl>nuget.org</ServerUrl>
+          <Version>7.0.0</Version>
+        </ProjectDependency>
+        <ProjectDependency>
+          <Dependencies i:nil="true" />
+          <FileName>Microsoft.Extensions.Caching.Abstractions.7.0.0.nupkg</FileName>
+          <Hash>amTyuT7kg8aSeurpC9cnxN5YnlNixoFZMuls0vgkacM=</Hash>
+          <Id>Microsoft.Extensions.Caching.Abstractions</Id>
+          <MasterUrl i:nil="true" />
+          <Name>Microsoft.Extensions.Caching.Abstractions</Name>
+          <ServerUrl>nuget.org</ServerUrl>
+          <Version>7.0.0</Version>
+        </ProjectDependency>
+        <ProjectDependency>
+          <Dependencies i:nil="true" />
+          <FileName>Microsoft.Extensions.Logging.7.0.0.nupkg</FileName>
+          <Hash>rr/NXIZ/3FG5FYGrHD7iIIr12AksP4CnfUy1YvEdDa8=</Hash>
+          <Id>Microsoft.Extensions.Logging</Id>
+          <MasterUrl i:nil="true" />
+          <Name>Microsoft.Extensions.Logging</Name>
+          <ServerUrl>nuget.org</ServerUrl>
+          <Version>7.0.0</Version>
+        </ProjectDependency>
+        <ProjectDependency>
+          <Dependencies i:nil="true" />
+          <FileName>Microsoft.Extensions.DependencyInjection.7.0.0.nupkg</FileName>
+          <Hash>N2DHyHiaNvYDQ77f8HI0gE0uIX2aj/rvejVGdCXRP4g=</Hash>
+          <Id>Microsoft.Extensions.DependencyInjection</Id>
+          <MasterUrl i:nil="true" />
+          <Name>Microsoft.Extensions.DependencyInjection</Name>
+          <ServerUrl>nuget.org</ServerUrl>
+          <Version>7.0.0</Version>
+        </ProjectDependency>
+        <ProjectDependency>
+          <Dependencies i:nil="true" />
+          <FileName>System.Formats.Asn1.8.0.1.nupkg</FileName>
+          <Hash>may/Wg+esmm1N14kQTG4ESMBi+GQKPp0ZrrBo/o6OXM=</Hash>
+          <Id>System.Formats.Asn1</Id>
+          <MasterUrl i:nil="true" />
+          <Name>System.Formats.Asn1</Name>
+          <ServerUrl>nuget.org</ServerUrl>
+          <Version>8.0.1</Version>
+        </ProjectDependency>
+        <ProjectDependency>
+          <Dependencies i:nil="true" />
+          <FileName>System.Security.Cryptography.Pkcs.7.0.3.nupkg</FileName>
+          <Hash>mnc1J0NoD5cUUnc4QTQwtLbxCF3x1JFG3xIhyCA+gD8=</Hash>
+          <Id>System.Security.Cryptography.Pkcs</Id>
+          <MasterUrl i:nil="true" />
+          <Name>System.Security.Cryptography.Pkcs</Name>
+          <ServerUrl>nuget.org</ServerUrl>
+          <Version>7.0.3</Version>
+        </ProjectDependency>
+        <ProjectDependency>
+          <Dependencies i:nil="true" />
+          <FileName>System.Security.Cryptography.Xml.7.0.1.nupkg</FileName>
+          <Hash>CH8+JVC8LyCSW75/6ZQ7ecMbSOAE1c16z4dG8JTp01w=</Hash>
+          <Id>System.Security.Cryptography.Xml</Id>
+          <MasterUrl i:nil="true" />
+          <Name>System.Security.Cryptography.Xml</Name>
+          <ServerUrl>nuget.org</ServerUrl>
+          <Version>7.0.1</Version>
+        </ProjectDependency>
+        <ProjectDependency>
+          <Dependencies i:nil="true" />
+          <FileName>Microsoft.AspNetCore.Authentication.JwtBearer.7.0.1.nupkg</FileName>
+          <Hash>e97cAithoXsjE+VOZ9NAhJK5POLSz46Cla7GBLdOdco=</Hash>
+          <Id>Microsoft.AspNetCore.Authentication.JwtBearer</Id>
+          <MasterUrl i:nil="true" />
+          <Name>Microsoft.AspNetCore.Authentication.JwtBearer</Name>
+          <ServerUrl>nuget.org</ServerUrl>
+          <Version>7.0.1</Version>
+        </ProjectDependency>
+        <ProjectDependency>
+          <Dependencies i:nil="true" />
+          <FileName>Microsoft.IdentityModel.Protocols.OpenIdConnect.6.15.1.nupkg</FileName>
+          <Hash>zusrC8/82UoQKTORaszA3IAk0jdso0mSIOKu1SGCS6c=</Hash>
+          <Id>Microsoft.IdentityModel.Protocols.OpenIdConnect</Id>
+          <MasterUrl i:nil="true" />
+          <Name>Microsoft.IdentityModel.Protocols.OpenIdConnect</Name>
+          <ServerUrl>nuget.org</ServerUrl>
+          <Version>6.15.1</Version>
+        </ProjectDependency>
+        <ProjectDependency>
+          <Dependencies i:nil="true" />
+          <FileName>Microsoft.IdentityModel.Protocols.6.15.1.nupkg</FileName>
+          <Hash>WbhA7RUe9MU7TiWuMzT5q5NJqj3J1cTsr/g8MJ545YA=</Hash>
+          <Id>Microsoft.IdentityModel.Protocols</Id>
+          <MasterUrl i:nil="true" />
+          <Name>Microsoft.IdentityModel.Protocols</Name>
+          <ServerUrl>nuget.org</ServerUrl>
+          <Version>6.15.1</Version>
+        </ProjectDependency>
+        <ProjectDependency>
+          <Dependencies i:nil="true" />
+          <FileName>Microsoft.IdentityModel.Logging.6.15.1.nupkg</FileName>
+          <Hash>Fzk75C0TTb11mGWSy3QXRIF1xWkIUFy1tuuZVvbm2so=</Hash>
+          <Id>Microsoft.IdentityModel.Logging</Id>
+          <MasterUrl i:nil="true" />
+          <Name>Microsoft.IdentityModel.Logging</Name>
+          <ServerUrl>nuget.org</ServerUrl>
+          <Version>6.15.1</Version>
+        </ProjectDependency>
+        <ProjectDependency>
+          <Dependencies i:nil="true" />
+          <FileName>Microsoft.IdentityModel.Tokens.6.15.1.nupkg</FileName>
+          <Hash>SPWKYWJuGx9veXxj6oZD3d2nwNBhoIAA5MxN2bM9T9I=</Hash>
+          <Id>Microsoft.IdentityModel.Tokens</Id>
+          <MasterUrl i:nil="true" />
+          <Name>Microsoft.IdentityModel.Tokens</Name>
+          <ServerUrl>nuget.org</ServerUrl>
+          <Version>6.15.1</Version>
+        </ProjectDependency>
+        <ProjectDependency>
+          <Dependencies i:nil="true" />
+          <FileName>Microsoft.CSharp.4.5.0.nupkg</FileName>
+          <Hash>dAhj/CgXG5VIy2dop1xplUsLje7uBPFjxasz9rdFIgY=</Hash>
+          <Id>Microsoft.CSharp</Id>
+          <MasterUrl i:nil="true" />
+          <Name>Microsoft.CSharp</Name>
+          <ServerUrl>nuget.org</ServerUrl>
+          <Version>4.5.0</Version>
+        </ProjectDependency>
+        <ProjectDependency>
+          <Dependencies i:nil="true" />
+          <FileName>System.Security.Cryptography.Cng.4.5.0.nupkg</FileName>
+          <Hash>9llRbEcY1fHYuTn3vGZaCxsFxSAqXl4bDA6Rz9b0pN4=</Hash>
+          <Id>System.Security.Cryptography.Cng</Id>
+          <MasterUrl i:nil="true" />
+          <Name>System.Security.Cryptography.Cng</Name>
+          <ServerUrl>nuget.org</ServerUrl>
+          <Version>4.5.0</Version>
+        </ProjectDependency>
+        <ProjectDependency>
+          <Dependencies i:nil="true" />
+          <FileName>System.IdentityModel.Tokens.Jwt.6.15.1.nupkg</FileName>
+          <Hash>NGaEQFk2juIas06aim5EknY2PZhVj51+ufja+e23l48=</Hash>
+          <Id>System.IdentityModel.Tokens.Jwt</Id>
+          <MasterUrl i:nil="true" />
+          <Name>System.IdentityModel.Tokens.Jwt</Name>
+          <ServerUrl>nuget.org</ServerUrl>
+          <Version>6.15.1</Version>
+        </ProjectDependency>
+        <ProjectDependency>
+          <Dependencies i:nil="true" />
+          <FileName>Microsoft.IdentityModel.JsonWebTokens.6.15.1.nupkg</FileName>
+          <Hash>wmrjcSCXYqTRCJPoz8m62r+ytU7X4NPF+6oCrWqG/SU=</Hash>
+          <Id>Microsoft.IdentityModel.JsonWebTokens</Id>
+          <MasterUrl i:nil="true" />
+          <Name>Microsoft.IdentityModel.JsonWebTokens</Name>
+          <ServerUrl>nuget.org</ServerUrl>
+          <Version>6.15.1</Version>
+        </ProjectDependency>
+        <ProjectDependency>
+          <Dependencies i:nil="true" />
+          <FileName>Microsoft.AspNetCore.Authentication.OpenIdConnect.7.0.1.nupkg</FileName>
+          <Hash>gTnWIPtIAM1d0sKrVemn0wwKiK+3W4uXUvQ3/85sfqQ=</Hash>
+          <Id>Microsoft.AspNetCore.Authentication.OpenIdConnect</Id>
+          <MasterUrl i:nil="true" />
+          <Name>Microsoft.AspNetCore.Authentication.OpenIdConnect</Name>
+          <ServerUrl>nuget.org</ServerUrl>
+          <Version>7.0.1</Version>
+        </ProjectDependency>
+        <ProjectDependency>
+          <Dependencies i:nil="true" />
+          <FileName>Microsoft.Extensions.Options.ConfigurationExtensions.7.0.0.nupkg</FileName>
+          <Hash>8hYZXhb/JJHrA86EdzLkP5gv50RWJIjr20LBD2C+PtI=</Hash>
+          <Id>Microsoft.Extensions.Options.ConfigurationExtensions</Id>
+          <MasterUrl i:nil="true" />
+          <Name>Microsoft.Extensions.Options.ConfigurationExtensions</Name>
+          <ServerUrl>nuget.org</ServerUrl>
+          <Version>7.0.0</Version>
+        </ProjectDependency>
+        <ProjectDependency>
+          <Dependencies i:nil="true" />
+          <FileName>Microsoft.Extensions.Configuration.Binder.7.0.0.nupkg</FileName>
+          <Hash>dIFAourb2UlKb8YKfJDlmMzGUSBTWo5gpObos29YLuI=</Hash>
+          <Id>Microsoft.Extensions.Configuration.Binder</Id>
+          <MasterUrl i:nil="true" />
+          <Name>Microsoft.Extensions.Configuration.Binder</Name>
+          <ServerUrl>nuget.org</ServerUrl>
+          <Version>7.0.0</Version>
+        </ProjectDependency>
+        <ProjectDependency>
+          <Dependencies i:nil="true" />
+          <FileName>Microsoft.IdentityModel.LoggingExtensions.8.14.0.nupkg</FileName>
+          <Hash>8/ykaUiJhuhhl8KoXDnze7ygxjHwv4gBBpTAcgo/A5w=</Hash>
+          <Id>Microsoft.IdentityModel.LoggingExtensions</Id>
+          <MasterUrl i:nil="true" />
+          <Name>Microsoft.IdentityModel.LoggingExtensions</Name>
+          <ServerUrl>nuget.org</ServerUrl>
+          <Version>8.14.0</Version>
+        </ProjectDependency>
+        <ProjectDependency>
+          <Dependencies i:nil="true" />
+          <FileName>Microsoft.Extensions.Logging.Abstractions.2.1.1.nupkg</FileName>
+          <Hash>TzbYgz4EemrYKHMvB9HWDkFmq0BkTetKPUwBpYHk9+k=</Hash>
+          <Id>Microsoft.Extensions.Logging.Abstractions</Id>
+          <MasterUrl i:nil="true" />
+          <Name>Microsoft.Extensions.Logging.Abstractions</Name>
+          <ServerUrl>nuget.org</ServerUrl>
+          <Version>2.1.1</Version>
+        </ProjectDependency>
+        <ProjectDependency>
+          <Dependencies i:nil="true" />
+          <FileName>Microsoft.IdentityModel.Protocols.OpenIdConnect.8.14.0.nupkg</FileName>
+          <Hash>Ni+kZnwFvu4irlROxf0ijXrvqvUM1ePpzNMtIoaCPIY=</Hash>
+          <Id>Microsoft.IdentityModel.Protocols.OpenIdConnect</Id>
+          <MasterUrl i:nil="true" />
+          <Name>Microsoft.IdentityModel.Protocols.OpenIdConnect</Name>
+          <ServerUrl>nuget.org</ServerUrl>
+          <Version>8.14.0</Version>
+        </ProjectDependency>
+        <ProjectDependency>
+          <Dependencies i:nil="true" />
+          <FileName>Microsoft.IdentityModel.Protocols.8.14.0.nupkg</FileName>
+          <Hash>e4EHnfZjIv6o5UdylHHo5LDGWMtsN8Nh0m/CcEfi+j8=</Hash>
+          <Id>Microsoft.IdentityModel.Protocols</Id>
+          <MasterUrl i:nil="true" />
+          <Name>Microsoft.IdentityModel.Protocols</Name>
+          <ServerUrl>nuget.org</ServerUrl>
+          <Version>8.14.0</Version>
+        </ProjectDependency>
+        <ProjectDependency>
+          <Dependencies i:nil="true" />
+          <FileName>System.IdentityModel.Tokens.Jwt.8.14.0.nupkg</FileName>
+          <Hash>huaZiEg+jXsWnVA+kYmMbajYhagqi08mwZ0WhNml7ek=</Hash>
+          <Id>System.IdentityModel.Tokens.Jwt</Id>
+          <MasterUrl i:nil="true" />
+          <Name>System.IdentityModel.Tokens.Jwt</Name>
+          <ServerUrl>nuget.org</ServerUrl>
+          <Version>8.14.0</Version>
+        </ProjectDependency>
+        <ProjectDependency>
+          <Dependencies i:nil="true" />
+          <FileName>Microsoft.IdentityModel.Validators.8.14.0.nupkg</FileName>
+          <Hash>Nj+XuTrZ/bPkTtvciaiO2lESy6KmnumI6JJoEg1WhJc=</Hash>
+          <Id>Microsoft.IdentityModel.Validators</Id>
+          <MasterUrl i:nil="true" />
+          <Name>Microsoft.IdentityModel.Validators</Name>
+          <ServerUrl>nuget.org</ServerUrl>
+          <Version>8.14.0</Version>
+        </ProjectDependency>
+      </Dependencies>
+      <FileName>Microsoft.Identity.Web.UI.3.13.2.nupkg</FileName>
+      <Hash>gthifBRNkXZEf6RTcwG/MApsfeitEoo/WRITDCD9KzY=</Hash>
+      <Id>Microsoft.Identity.Web.UI</Id>
+      <MasterUrl i:nil="true" />
+      <Name>Microsoft.Identity.Web.UI</Name>
+      <ServerUrl>nuget.org</ServerUrl>
+      <Version>3.13.2</Version>
+    </ProjectDependency>
+  </Dependencies>
+  <Description></Description>
+  <Files>
+    <ProjectFileItem z:Id="i2">
+      <IsMain>true</IsMain>
+      <Path>Main.pix</Path>
+    </ProjectFileItem>
+    <ProjectFileItem z:Id="i3">
+      <IsMain>false</IsMain>
+      <Path>Framework\ReadConfig.pix</Path>
+    </ProjectFileItem>
+    <ProjectFileItem z:Id="i4">
+      <IsMain>false</IsMain>
+      <Path>Framework\InitApplications.pix</Path>
+    </ProjectFileItem>
+    <ProjectFileItem z:Id="i5">
+      <IsMain>false</IsMain>
+      <Path>Framework\CloseApplications.pix</Path>
+    </ProjectFileItem>
+    <ProjectFileItem z:Id="i6">
+      <IsMain>false</IsMain>
+      <Path>Framework\KillApplications.pix</Path>
+    </ProjectFileItem>
+    <ProjectFileItem z:Id="i7">
+      <IsMain>false</IsMain>
+      <Path>Framework\GetTransactionItem.pix</Path>
+    </ProjectFileItem>
+    <ProjectFileItem z:Id="i8">
+      <IsMain>false</IsMain>
+      <Path>ProcessTransactionItem.pix</Path>
+    </ProjectFileItem>
+    <ProjectFileItem z:Id="i9">
+      <IsMain>false</IsMain>
+      <Path>Framework\SetTransactionStatus.pix</Path>
+    </ProjectFileItem>
+    <ProjectFileItem z:Id="i10">
+      <IsMain>false</IsMain>
+      <Path>Data\Config.xlsx</Path>
+    </ProjectFileItem>
+    <ProjectFileItem z:Id="i11">
+      <IsMain>false</IsMain>
+      <Path>Framework\SubmitForm.pix</Path>
+    </ProjectFileItem>
+  </Files>
+  <MasterUploadId i:nil="true" />
+  <Name>PROJECT_ROOT</Name>
+  <PlatformVersion xmlns:d2p1="http://schemas.datacontract.org/2004/07/System">
+    <d2p1:_Build>3</d2p1:_Build>
+    <d2p1:_Major>2</d2p1:_Major>
+    <d2p1:_Minor>27</d2p1:_Minor>
+    <d2p1:_Revision>0</d2p1:_Revision>
+  </PlatformVersion>
+  <ProjectMaterUploadIds i:nil="true" />
+  <ProjectNamespaces xmlns:d2p1="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+    <d2p1:string>System</d2p1:string>
+    <d2p1:string>System.IO</d2p1:string>
+    <d2p1:string>System.Collections.Generic</d2p1:string>
+    <d2p1:string>System.Linq</d2p1:string>
+    <d2p1:string>System.Data</d2p1:string>
+    <d2p1:string>System.Xml.Linq</d2p1:string>
+  </ProjectNamespaces>
+  <Version xmlns:d2p1="http://schemas.datacontract.org/2004/07/System">
+    <d2p1:_Build>-1</d2p1:_Build>
+    <d2p1:_Major>1</d2p1:_Major>
+    <d2p1:_Minor>0</d2p1:_Minor>
+    <d2p1:_Revision>-1</d2p1:_Revision>
+  </Version>
+</RobotizationProject>
